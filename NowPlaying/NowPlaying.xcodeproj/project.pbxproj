@@ -359,7 +359,7 @@
 			repositoryURL = "https://github.com/bitmovin/player-ios.git";
 			requirement = {
 				kind = exactVersion;
-				version = 3.130.0;
+				version = 3.131.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
