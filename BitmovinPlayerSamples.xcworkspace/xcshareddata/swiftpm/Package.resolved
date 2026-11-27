@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/bitmovin/player-ios.git",
       "state" : {
-        "revision" : "7871b6cf387099e650dc42af7cea1656858959b9",
-        "version" : "3.131.1"
+        "revision" : "0def410bebbb09b6e2bf8601076ea0fc061fcf88",
+        "version" : "3.132.0"
       }
     },
     {
@@ -23,8 +23,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/bitmovin/player-ios-core.git",
       "state" : {
-        "revision" : "d09d551af3aa2bcf4c5c23cf446a92d78817762b",
-        "version" : "3.131.1"
+        "revision" : "7e5c6ac3764cdae359cebd308b464635466cf97e",
+        "version" : "3.132.0"
       }
     },
     {
